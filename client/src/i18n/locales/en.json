@@ -1,0 +1,205 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "adoption": "Adoption",
+    "rescue": "Report Rescue",
+    "volunteer": "Volunteer",
+    "fostering": "Fostering"
+  },
+  "hero": {
+    "title": "Find Your Perfect Companion",
+    "subtitle": "Adopt, volunteer, or help rescue animals in need. Every life matters.",
+    "adoptButton": "Adopt Now",
+    "volunteerButton": "Volunteer"
+  },
+  "about": {
+    "title": "About Our Shelter",
+    "mission": "Our Mission",
+    "missionText": "We are dedicated to providing a safe haven for abandoned, abused, and neglected animals while working to find them loving forever homes.",
+    "vision": "Our Vision",
+    "visionText": "A world where every animal has a loving home and is treated with compassion and respect.",
+    "values": "Our Values",
+    "valuesText": "Compassion, integrity, and dedication guide everything we do. We believe every animal deserves a second chance at happiness.",
+    "stats": {
+      "animalsRescued": "Animals Rescued",
+      "successfulAdoptions": "Successful Adoptions",
+      "volunteers": "Active Volunteers",
+      "yearsServing": "Years Serving"
+    }
+  },
+  "adoption": {
+    "title": "Adopt a Friend",
+    "subtitle": "Find your perfect companion from our loving animals",
+    "filter": {
+      "all": "All Animals",
+      "dogs": "Dogs",
+      "cats": "Cats",
+      "birds": "Birds",
+      "other": "Other"
+    },
+    "animalCard": {
+      "age": "Age",
+      "gender": "Gender",
+      "size": "Size",
+      "adoptButton": "Adopt Me",
+      "learnMore": "Learn More"
+    },
+    "form": {
+      "title": "Adoption Application",
+      "personalInfo": "Personal Information",
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "address": "Address",
+      "age": "Your Age",
+      "occupation": "Occupation",
+      "experience": "Experience with Animals",
+      "livingSituation": "Living Situation",
+      "hasOtherPets": "Do you have other pets?",
+      "hasChildren": "Do you have children?",
+      "yardAccess": "Do you have yard access?",
+      "submitButton": "Submit Application",
+      "success": "Application submitted successfully! We'll contact you soon."
+    }
+  },
+  "rescue": {
+    "title": "Report a Rescue",
+    "subtitle": "Help us save animals in need by reporting rescues",
+    "form": {
+      "title": "Rescue Report Form",
+      "reporterInfo": "Reporter Information",
+      "name": "Your Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "animalInfo": "Animal Information",
+      "species": "Species",
+      "description": "Description of the animal",
+      "condition": "Animal's Condition",
+      "conditionOptions": {
+        "good": "Good",
+        "injured": "Injured",
+        "sick": "Sick",
+        "critical": "Critical",
+        "unknown": "Unknown"
+      },
+      "approximateAge": "Approximate Age",
+      "color": "Color",
+      "size": "Size",
+      "sizeOptions": {
+        "small": "Small",
+        "medium": "Medium",
+        "large": "Large",
+        "unknown": "Unknown"
+      },
+      "location": "Location",
+      "address": "Address",
+      "city": "City",
+      "urgency": "Urgency Level",
+      "urgencyOptions": {
+        "low": "Low",
+        "medium": "Medium",
+        "high": "High",
+        "critical": "Critical"
+      },
+      "notes": "Additional Notes",
+      "submitButton": "Submit Report",
+      "success": "Rescue report submitted successfully! We'll investigate as soon as possible."
+    }
+  },
+  "volunteer": {
+    "title": "Volunteer with Us",
+    "subtitle": "Make a difference in the lives of animals",
+    "benefits": {
+      "title": "Volunteer Benefits",
+      "makeDifference": "Make a real difference",
+      "learnSkills": "Learn new skills",
+      "meetPeople": "Meet like-minded people",
+      "flexibleHours": "Flexible hours"
+    },
+    "form": {
+      "title": "Volunteer Application",
+      "personalInfo": "Personal Information",
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "address": "Address",
+      "age": "Age",
+      "emergencyContact": "Emergency Contact",
+      "emergencyName": "Emergency Contact Name",
+      "emergencyPhone": "Emergency Contact Phone",
+      "emergencyRelationship": "Relationship",
+      "availability": "Availability",
+      "days": "Available Days",
+      "timeSlots": "Preferred Time Slots",
+      "interests": "Areas of Interest",
+      "experience": "Experience",
+      "withAnimals": "Do you have experience with animals?",
+      "description": "Describe your experience",
+      "previousVolunteering": "Previous volunteering experience",
+      "skills": "Skills",
+      "submitButton": "Submit Application",
+      "success": "Volunteer application submitted successfully! We'll contact you soon."
+    }
+  },
+  "fostering": {
+    "title": "Foster an Animal",
+    "subtitle": "Provide temporary care for animals in need",
+    "benefits": {
+      "title": "Fostering Benefits",
+      "saveLives": "Save lives",
+      "prepareAdoption": "Prepare animals for adoption",
+      "flexibleCommitment": "Flexible commitment",
+      "supportProvided": "Support provided"
+    },
+    "form": {
+      "title": "Fostering Application",
+      "personalInfo": "Personal Information",
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "address": "Address",
+      "age": "Age",
+      "occupation": "Occupation",
+      "experience": "Experience with Animals",
+      "livingSituation": "Living Situation",
+      "hasOtherPets": "Do you have other pets?",
+      "hasChildren": "Do you have children?",
+      "yardAccess": "Do you have yard access?",
+      "expectedDuration": "Expected Fostering Duration",
+      "specialInstructions": "Special Instructions or Preferences",
+      "submitButton": "Submit Application",
+      "success": "Fostering application submitted successfully! We'll contact you soon."
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "male": "Male",
+    "female": "Female",
+    "yes": "Yes",
+    "no": "No",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "footer": {
+    "contact": "Contact Us",
+    "address": "123 Animal Street, Pet City, PC 12345",
+    "phone": "+1 (555) 123-4567",
+    "email": "info@animalshelter.com",
+    "hours": "Open Hours",
+    "weekdays": "Monday - Friday: 9:00 AM - 6:00 PM",
+    "weekends": "Saturday - Sunday: 10:00 AM - 4:00 PM",
+    "social": "Follow Us",
+    "copyright": "© 2024 Animal Shelter. All rights reserved."
+  }
+}
